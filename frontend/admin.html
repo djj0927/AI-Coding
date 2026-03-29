@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>社团管理员后台 - 招新匹配平台</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>社团管理员后台</h1>
+        <p>管理社团信息、查看报名列表、审核新成员。</p>
+    </header>
+
+    <main>
+        <section id="login-section">
+            <h2>管理员登录</h2>
+            <form id="login-form" class="apply-form">
+                <label>账号<input type="text" id="login-username" placeholder="admin" /></label>
+                <label>密码<input type="password" id="login-password" placeholder="admin123" /></label>
+                <button type="submit" class="primary-button">登录</button>
+            </form>
+            <div id="login-result" class="notification"></div>
+        </section>
+
+        <section id="admin-panel" class="hidden">
+            <div class="admin-actions">
+                <button id="logout-button" class="primary-button">退出登录</button>
+            </div>
+
+            <section>
+                <h2>社团管理</h2>
+                <div id="club-table"></div>
+                <h3>新增社团</h3>
+                <form id="club-form" class="apply-form">
+                    <label>名称<input type="text" id="club-name" placeholder="社团名称" /></label>
+                    <label>类别<input type="text" id="club-category" placeholder="艺术类 / 科技类" /></label>
+                    <label>标签<input type="text" id="club-tags" placeholder="摄影, 创意, 技术" /></label>
+                    <label>简介<textarea id="club-description" rows="3" placeholder="社团简介"></textarea></label>
+                    <label>招新时间<input type="text" id="club-recruitment" placeholder="3月-4月" /></label>
+                    <label>名额<input type="number" id="club-quota" placeholder="20" /></label>
+                    <label>联系人<input type="text" id="club-contact" placeholder="email@university.edu" /></label>
+                    <label>热度<input type="number" id="club-hotness" placeholder="80" /></label>
+                    <button type="submit" class="primary-button">保存社团</button>
+                </form>
+                <div id="club-result" class="notification"></div>
+            </section>
+
+            <section>
+                <h2>报名审核</h2>
+                <div id="application-table"></div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>管理员后台原型 | 仅用于展示平台管理流程。</p>
+    </footer>
+
+    <script src="admin.js"></script>
+</body>
+</html>

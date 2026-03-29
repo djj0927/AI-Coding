@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>社团招新智能匹配平台</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>社团招新智能匹配平台</h1>
+        <p>帮助新生快速发现适合的社团，并完成一键报名。</p>
+        <p><a href="/admin">管理员后台入口</a></p>
+    </header>
+
+    <main>
+        <section id="club-list-section">
+            <h2>社团广场</h2>
+            <div id="club-list" class="card-grid"></div>
+        </section>
+
+        <section id="quiz-section">
+            <h2>兴趣测评</h2>
+            <div id="quiz-form"></div>
+            <button id="submit-quiz" class="primary-button">生成推荐</button>
+        </section>
+
+        <section id="recommendation-section">
+            <h2>智能推荐</h2>
+            <div id="recommendation-list" class="card-grid"></div>
+        </section>
+
+        <section id="apply-section">
+            <h2>一键报名</h2>
+            <form id="apply-form" class="apply-form">
+                <label>姓名<input type="text" id="applicant-name" placeholder="请输入姓名" /></label>
+                <label>学号<input type="text" id="applicant-id" placeholder="请输入学号" /></label>
+                <label>社团ID<input type="number" id="apply-club-id" placeholder="输入要报名的社团ID" /></label>
+                <label>报名理由<textarea id="apply-reason" rows="4" placeholder="简要说明加入动机"></textarea></label>
+                <button type="submit" class="primary-button">提交报名</button>
+            </form>
+            <div id="apply-result" class="notification"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>原型展示版本 | 后续可扩展社团后台与用户登录。</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
